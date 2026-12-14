@@ -1,0 +1,18 @@
+[package]
+name = "discord-system-shenanigans"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ntapi = "0.4.3"
+scopeguard = "1.2.0"
+windows-sys = { version = "0.101.0", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Pipes",
+    "Win32_System_Services",
+    "Win32_System_IO",
+    "Win32_System_Threading",
+    "Win32_Security_Authorization",
+] }
