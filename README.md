@@ -47,3 +47,9 @@ This exploit has a few requirements:
 ## Mitigations
 
 Uninstall the Discord System Helper (Settings -> System -> System Helper -> Uninstall)
+
+## How bad is this really?
+
+To be honest this is not really something to worry about. There's quite a list of requirements to check off before you are vulnerable to this exploit, plus an attacker would already need to have access to your device.
+
+If you still want to worry: BrokenPipe (LPE in Steam) has been known about for months, is still not patched, and is much worse than this (you don't need an admin account). Valve please fix.
